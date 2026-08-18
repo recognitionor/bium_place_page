@@ -3,6 +3,7 @@ import Hero from '@/components/Hero';
 import Features from '@/components/Features';
 import Process from '@/components/Process';
 import Footer from '@/components/Footer';
+import CommunityPreview from '@/components/CommunityPreview';
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
       <div className="flex-1">
         <Hero />
         <Features />
+        <CommunityPreview />
         <Process />
       </div>
       <Footer />
